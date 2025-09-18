@@ -1,4 +1,4 @@
-##After you change the dependent library, commit its code to your repository to use the updated library in the dependent project you need to edit the portfile.cmake file for the dependent library. 
+## After you change the dependent library, commit its code to your repository to use the updated library in the dependent project you need to edit the portfile.cmake file for the dependent library. 
 
 ```
 set(GIT_REF_of_library ad16a2e0ccaaaef0d06a9cb79bb16df8fe936c97)
@@ -29,7 +29,7 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
 
-##The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
+## The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
 
 Assuming you have a command line git installed this can be as easy as:
 ```
@@ -37,7 +37,7 @@ PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
 1d050ed372fdb0374a272965a55375d0a4a0a13f
 ```
 
-##Then you go to the build folder for the application and have cmake configure again:
+## Then you go to the build folder for the application and have cmake configure again:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build> cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
@@ -114,4 +114,4 @@ Call Stack (most recent call first):
 -- Configuring incomplete, errors occurred!
 ```
 
-##The build will fail 
+## The build will fail 
