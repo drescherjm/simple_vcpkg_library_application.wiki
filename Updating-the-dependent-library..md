@@ -29,6 +29,13 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
 
+The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
+
+Assuming you have a command line git installed this can be as easy as:
+```
+PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
+1d050ed372fdb0374a272965a55375d0a4a0a13f
+```
 
 error: building simple-vcpkg-library:x64-windows failed with: BUILD_FAILED
 See https://learn.microsoft.com/vcpkg/troubleshoot/build-failures?WT.mc_id=vcpkg_inproduct_cli for more information.
