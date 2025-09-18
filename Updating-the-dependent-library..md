@@ -1,4 +1,5 @@
-### After you change the dependent library, commit its code to your repository to use the updated library in the dependent project you need to edit the portfile.cmake file for the dependent library. 
+### First Step:
+After you change the dependent library, commit its code to your repository to use the updated library in the dependent project you need to edit the portfile.cmake file for the dependent library. 
 
 ```
 set(GIT_REF_of_library ad16a2e0ccaaaef0d06a9cb79bb16df8fe936c97)
@@ -29,7 +30,8 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
 
-### The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
+### Update the hash of the library:
+The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
 
 Assuming you have a command line git installed this can be as easy as:
 ```
