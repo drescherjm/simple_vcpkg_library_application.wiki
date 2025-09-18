@@ -33,7 +33,7 @@ file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share
 ### Update the hash of the library:
 The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
 
-Assuming you have a command line git installed this can be as easy as:
+Assuming you have a [command line git](https://git-scm.com/downloads) installed this can be as easy as:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
 1d050ed372fdb0374a272965a55375d0a4a0a13f
