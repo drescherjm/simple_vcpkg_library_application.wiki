@@ -41,7 +41,9 @@ PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
 
 The output of this command is the hash code we need to use for the updated `GIT_REF_of_library` variable.
 
-### Then you go to the build folder for the application and have cmake configure again:
+### Configure with CMake
+Then you go to the build folder for the application and have cmake configure again:
+
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build> cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
