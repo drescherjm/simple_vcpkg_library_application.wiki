@@ -1,5 +1,5 @@
 ### First Step:
-After you change the dependent library, commit its code to your repository to use the updated library in the dependent project you need to edit the portfile.cmake file for the dependent library. 
+After committing changes to a dependent library, you must edit its `portfile.cmake` file to use the updates in your project.
 
 ```
 set(GIT_REF_of_library ad16a2e0ccaaaef0d06a9cb79bb16df8fe936c97)
