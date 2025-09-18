@@ -199,4 +199,5 @@ All requested installations completed successfully in: 3.5 s
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>
 ```
 
-### At this point you can open the project in Visual Studio.
+### Use the your project with the updated library:
+At this point you can open the project in Visual Studio and build.
