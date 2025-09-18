@@ -114,7 +114,8 @@ Call Stack (most recent call first):
 -- Configuring incomplete, errors occurred!
 ```
 
-### The build will fail. This is expected because the hash of your library's download has changed. Copy the SHA512 code that is listed in the log after **note: Actual  :** and paste that where the old hash is in the portfile.cmake. This goes just after **SHA512** make sure you put 1 space after SHA512 then paste the code replacing the old code.
+### The build will fail. 
+This is expected because the hash of your library's download has changed. Copy the SHA512 code that is listed in the log after **note: Actual  :** and paste that where the old hash is in the portfile.cmake. This goes just after **SHA512** make sure you put 1 space after SHA512 then paste the code replacing the old code.
 
 ### After you make this change reconfigure and it should work:
 ```
