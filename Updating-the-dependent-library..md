@@ -41,7 +41,7 @@ PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
 
 The output of this command is the hash code we need to use for the updated `GIT_REF_of_library` variable.
 
-### Configure with CMake
+### Configure with CMake:
 Then you go to the build folder for the application and have cmake configure again:
 
 ```
@@ -120,10 +120,12 @@ Call Stack (most recent call first):
 -- Configuring incomplete, errors occurred!
 ```
 
-### The build will fail. 
+### The build will fail: 
 This is expected because the hash of your library's download has changed. Copy the SHA512 code that is listed in the log after **note: Actual  :** and paste that where the old hash is in the portfile.cmake. This goes just after **SHA512** make sure you put 1 space after SHA512 then paste the code replacing the old code.
 
-### After you make this change reconfigure and it should work:
+### Configure with CMake again:
+
+After you made change in the `portfile.cmake` from the above step and saved the file the reconfigure and it should work:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build> cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
