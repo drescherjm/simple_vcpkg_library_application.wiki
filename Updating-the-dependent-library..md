@@ -29,7 +29,7 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
 
-## The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
+### The first change you need to make is to set the `GIT_REF_of_library` to the commit hash of the latest commit you made for the dependent library. 
 
 Assuming you have a command line git installed this can be as easy as:
 ```
@@ -37,7 +37,7 @@ PS C:\Users\User\Projects\simple_vcpkg_library> git rev-parse HEAD
 1d050ed372fdb0374a272965a55375d0a4a0a13f
 ```
 
-## Then you go to the build folder for the application and have cmake configure again:
+### Then you go to the build folder for the application and have cmake configure again:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build> cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
@@ -114,9 +114,9 @@ Call Stack (most recent call first):
 -- Configuring incomplete, errors occurred!
 ```
 
-## The build will fail. This is expected because the hash of your library's download has changed. Copy the SHA512 code that is listed in the log after **note: Actual  :** and paste that where the old hash is in the portfile.cmake. This goes just after **SHA512** make sure you put 1 space after SHA512 then paste the code replacing the old code.
+### The build will fail. This is expected because the hash of your library's download has changed. Copy the SHA512 code that is listed in the log after **note: Actual  :** and paste that where the old hash is in the portfile.cmake. This goes just after **SHA512** make sure you put 1 space after SHA512 then paste the code replacing the old code.
 
-## After you make this change reconfigure and it should work:
+### After you make this change reconfigure and it should work:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build> cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
@@ -190,4 +190,4 @@ All requested installations completed successfully in: 3.5 s
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>
 ```
 
-## At this point you can open the project in Visual Studio.
+### At this point you can open the project in Visual Studio.
