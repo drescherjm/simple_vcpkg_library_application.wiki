@@ -12,5 +12,5 @@ The `simple_vcpkg_library_application/vckg.json` file configures vcpkg settings 
 
 The most important part of this is that it tells vcpkg that the current project is dependent on a project called `simple-vcpkg-library` 
 
-Since `simple-vcpkg-library` isn't a port that is in the vcpkg repository we will use a local port overlay.
+Since `simple-vcpkg-library` isn't a port that is in the vcpkg repository we will use a [[local port overlay]].
 <br>The [[vcpkg-configuration.json]] file can (amongst other things) tell vcpkg were to look for overlay ports. 
