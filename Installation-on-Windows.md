@@ -129,6 +129,11 @@ d-----         9/18/2025  10:33 PM                build
 PS C:\Users\User\Projects\simple_vcpkg_library_application>
 ```
 
+### Change Directory to the build folder:
+```
+PS C:\Users\User\Projects\simple_vcpkg_library_application> cd .\build\
+```
+
 ### Configure the project with CMake:
 
 After changing directory to the build folder you created in the last step you will have CMake configure the project which will use [vcpkg manifest mode](https://learn.microsoft.com/en-us/vcpkg/concepts/manifest-mode) to build and install the dependent library. 
@@ -136,12 +141,13 @@ The command you will type is the following:
 ```
 cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 ```
-
-
-
-
+Notes:
 ```
-PS C:\Users\User\Projects\simple_vcpkg_library_application> cd .\build\
+-S .. means that the source code is up 1 folder in the `C:\Users\User\Projects\simple_vcpkg_library_application` folder.
+-B . means to put the build output in the current folder.
+
+#### Here is that command in action:
+```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>  cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 -- Running vcpkg install
 Detecting compiler hash for triplet x64-windows...
