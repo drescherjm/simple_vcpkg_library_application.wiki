@@ -97,3 +97,6 @@ Mode                 LastWriteTime         Length Name
 d-----         9/18/2025   9:43 PM                simple_vcpkg_library_application
 d-----         9/18/2025   9:41 PM                vcpkg
 ```
+
+### Install CMake and Visual Studio:
+
