@@ -1,4 +1,4 @@
-The `vckg.json` file configures vcpkg settings. 
+The `simple_vcpkg_library_application/vckg.json` file configures vcpkg settings for the [simple_vcpkg_library_application](https://github.com/drescherjm/simple_vcpkg_library_application)
 
 ```json
 {
