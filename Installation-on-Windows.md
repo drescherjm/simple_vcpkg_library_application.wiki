@@ -130,7 +130,6 @@ PS C:\Users\User\Projects\simple_vcpkg_library_application>
 ```
 
 ### Configure the project with CMake:
-
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application> cd .\build\
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>  cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
@@ -231,3 +230,6 @@ All requested installations completed successfully in: 4.2 s
 -- Build files have been written to: C:/Users/User/Projects/simple_vcpkg_library_application/build
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>
 ```
+
+### The project is ready to use:
+If you get the `Build files have been written to: C:/Users/User/Projects/simple_vcpkg_library_application/build` part in the last step you are ready to open the project in Visual Studio. 
