@@ -27,8 +27,10 @@ If you left the this project (or what CMake calls a target) the default and atte
 
 The message basically says that the executable for ALL_BUILD can't be found. Since ALL_BUILD isn't an executable the message is correct. The solution here is to switch the default Startup Project to the executable.
 
-## Switch the Startup Project:
+## Switch the Startup Project in Solution Explorer:
 
-To fix this we need to set 
+To fix this we need to set simple_vcpkg_library_application as the startup project. First we open Solution Explorer. By default it will be in a tabbed interface in the right most pane however the user can change the default. In that case you can press ***Ctrl-Alt-L*** or navigate to the View menu and click on "Solution Explorer"
 
 <img width="528" height="805" alt="image" src="https://github.com/user-attachments/assets/237d1724-d04d-4d9b-b216-cde83696752c" />
+
+Right click on ***simple_vcpkg_library_application*** and click "Set as Startup Project"
