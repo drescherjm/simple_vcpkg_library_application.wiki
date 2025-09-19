@@ -28,3 +28,7 @@ From the start menu run ***Visual Studio Installer***
 When the window opens it should show that you have ***Visual Studio Community 2022*** installed. If it asks you apply an update. After that is finished click the ***Modify*** button next to Visual Studio.
 
 <img width="891" height="312" alt="image" src="https://github.com/user-attachments/assets/b4331d97-22eb-4343-83e8-ec21a8b553d5" />
+
+Then click the checkbox next to ***Desktop development with C++***
+<img width="1230" height="626" alt="image" src="https://github.com/user-attachments/assets/76037961-5c17-4513-89dd-375282968f6e" />
+
