@@ -24,3 +24,26 @@ PS C:\Users\User> cd .\Projects
 PS C:\Users\User\Projects> 
 ```
 ### Then clone vcpkg:
+```
+PS C:\Users\User\Projects> git clone https://github.com/microsoft/vcpkg.git
+Cloning into 'vcpkg'...
+remote: Enumerating objects: 286204, done.
+remote: Counting objects: 100% (558/558), done.
+remote: Compressing objects: 100% (285/285), done.
+remote: Total 286204 (delta 451), reused 273 (delta 273), pack-reused 285646 (from 4)
+Receiving objects: 100% (286204/286204), 89.29 MiB | 35.23 MiB/s, done.
+Resolving deltas: 100% (191089/191089), done.
+Updating files: 100% (12811/12811), done.
+PS C:\Users\User\Projects> dir
+
+
+    Directory: C:\Users\User\Projects
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         9/18/2025   9:29 PM                vcpkg
+
+
+PS C:\Users\User\Projects>
+```
