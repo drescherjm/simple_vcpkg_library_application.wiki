@@ -1,0 +1,22 @@
+```
+PS C:\Users\User> winget install Microsoft.VisualStudio.2022.Community Kitware.CMake
+(1/2) Found Visual Studio Community 2022 [Microsoft.VisualStudio.2022.Community] Version 17.14.13
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://download.visualstudio.microsoft.com/download/pr/89ee1303-1ba2-4f66-b07c-5099983fd1e4/e6cba8694921232100e326289f25bf5aec7c42bf7481f929753bd24472843842/vs_Community.exe
+  ██████████████████████████████  4.25 MB / 4.25 MB
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+
+(2/2) Found CMake [Kitware.CMake] Version 4.1.1
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://github.com/Kitware/CMake/releases/download/v4.1.1/cmake-4.1.1-windows-x86_64.msi
+  ██████████████████████████████  33.5 MB / 33.5 MB
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+
+PS C:\Users\User>
+```
