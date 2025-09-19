@@ -32,8 +32,8 @@ When the window opens it should show that you have ***Visual Studio Community 20
 Then click the checkbox next to ***Desktop development with C++***
 <img width="1230" height="626" alt="image" src="https://github.com/user-attachments/assets/76037961-5c17-4513-89dd-375282968f6e" />
 
-### After this press ***Modify*** in the bottom right hand corner and accept the UAC prompt.
+### Start the install of the C++ compiler:
+Press ***Modify*** in the bottom right hand corner and accept the UAC prompt.
 
-### Then it will add the C++ compiler and tools:
 <img width="850" height="217" alt="image" src="https://github.com/user-attachments/assets/8259d538-cd50-4b50-a54e-26ef49880169" />
 
