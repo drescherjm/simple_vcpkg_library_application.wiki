@@ -1,5 +1,7 @@
 A `portfile.cmake` is the main file that tells vcpkg (and thus CMake) how to fetch, configure build and install the port.
 
+Here is the contents of the `./vcpkg/ports/simple-vcpkg-library/portfile.cmake` file:
+
 ```cmake
 set(GIT_REF_of_library 1d050ed372fdb0374a272965a55375d0a4a0a13f)
 
