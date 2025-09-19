@@ -3,3 +3,21 @@ The first step would be to make sure you install at least 1 of these tools to wo
 2. [GitHub Desktop](https://desktop.github.com/download)
 3. [GitHub CLI](https://cli.github.com)
 
+### Select a folder for your projects:
+For this example I created a Projects folder in the user profile. I opened PowerShell and typed
+```
+PS C:\Users\User> mkdir .\Projects
+
+
+    Directory: C:\Users\User
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         9/18/2025   9:08 PM                Projects
+
+
+PS C:\Users\User> cd .\Projects
+PS C:\Users\User\Projects> 
+```
+### Then clone vcpkg:
