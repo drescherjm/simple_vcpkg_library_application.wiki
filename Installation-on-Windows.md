@@ -100,3 +100,23 @@ d-----         9/18/2025   9:41 PM                vcpkg
 
 ### Install CMake and Visual Studio:
 [[Install CMake and Visual Studio 2022 Community With Winget]]
+
+### Restart PowerShell and get in the Projects folder:
+If you needed to install anything in the last step its a good idea to restart PowerShell. I am using PowerShell in a tab in [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal)
+
+```
+PS C:\Users\User> cd Projects
+PS C:\Users\User\Projects> 
+```
+
+### Setup the project:
+With CMake it's preferred to do out of source building. So we will start by changing directory to the folder containing the code for this repository. 
+```
+PS C:\Users\User\Projects> cd .\simple_vcpkg_library_application\
+PS C:\Users\User\Projects\simple_vcpkg_library_application>
+```
+
+### Configure the project with CMake:
+
+```
+
