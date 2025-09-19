@@ -148,6 +148,8 @@ This means to put the build output in the current folder.
 3. `-DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake"`  
 Injects and integrates [vcpkg](https://github.com/Microsoft/vcpkg) scripts into CMake. Before your project's code configures vcpkg will look for `vcpkg.json` and `vcpkg-configuration.json` among other files in the source folder. It will process the settings in these files and attempt to install any dependencies needed. 
 
+[[Description of CMake Configure]]
+
 #### Here is that command in action:
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>  cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
