@@ -86,5 +86,14 @@ remote: Compressing objects: 100% (25/25), done.
 remote: Total 38 (delta 9), reused 31 (delta 5), pack-reused 0 (from 0)
 Receiving objects: 100% (38/38), 6.64 KiB | 3.32 MiB/s, done.
 Resolving deltas: 100% (9/9), done.
-PS C:\Users\User\Projects>
+PS C:\Users\User\Projects> dir
+
+
+    Directory: C:\Users\User\Projects
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         9/18/2025   9:43 PM                simple_vcpkg_library_application
+d-----         9/18/2025   9:41 PM                vcpkg
 ```
