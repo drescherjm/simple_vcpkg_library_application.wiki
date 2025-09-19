@@ -34,3 +34,8 @@ To fix this we need to set simple_vcpkg_library_application as the startup proje
 <img width="528" height="805" alt="image" src="https://github.com/user-attachments/assets/237d1724-d04d-4d9b-b216-cde83696752c" />
 
 Right click on ***simple_vcpkg_library_application*** and click "Set as Startup Project"
+
+## Now you can debug:
+
+At this point you should be able to debug or run the application in either of the configuratons:
+<img width="1125" height="828" alt="image" src="https://github.com/user-attachments/assets/909f0ce7-3144-4780-ba8a-39a42d47a5a9" />
