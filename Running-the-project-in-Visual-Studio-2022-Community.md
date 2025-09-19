@@ -13,7 +13,7 @@ Double click on the simple_vcpkg_application.sln file to open it in Visual Studi
 
 <img width="1242" height="702" alt="image" src="https://github.com/user-attachments/assets/baa22885-815b-460e-81ec-b4739ca1d4ef" />
 
-## Switch from the ALL_BUILD project:
+## The ALL_BUILD project:
 By default for all CMake based projects you will have an ***ALL_BUILD*** project and when you first open your solution file this project will be the default or ***startup project***
 <img width="1238" height="878" alt="image" src="https://github.com/user-attachments/assets/00d222b8-1dc1-4512-b08d-a12b5470ce76" />
 
