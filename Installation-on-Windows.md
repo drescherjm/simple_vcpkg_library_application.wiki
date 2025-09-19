@@ -109,8 +109,8 @@ PS C:\Users\User> cd Projects
 PS C:\Users\User\Projects> 
 ```
 
-### Setup the project:
-With CMake it's preferred to do out of source building. So we will start by changing directory to the folder containing the code for this repository. 
+### Create the build folder for the project:
+With CMake it's [preferred to do out of source building](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Getting%20Started.html#directory-structure). So we will start by changing directory to the folder containing the code for this repository. 
 ```
 PS C:\Users\User\Projects> cd .\simple_vcpkg_library_application\
 PS C:\Users\User\Projects\simple_vcpkg_library_application>
