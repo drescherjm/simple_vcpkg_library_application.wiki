@@ -7,10 +7,12 @@ After you open the file explorer click on the ***...*** on the toolbar.
 
 <img width="176" height="324" alt="image" src="https://github.com/user-attachments/assets/e3044bbc-dba4-4c2b-8893-9506deeaff3c" />
 
-##Then click Options:
+## Then click Options:
+<img width="379" height="473" alt="image" src="https://github.com/user-attachments/assets/b7634688-f098-4277-967f-16fca55ee2fd" />
 
-
-
+## Next click "View"
 <img width="376" height="473" alt="image" src="https://github.com/user-attachments/assets/0565952a-cc30-4bcb-82c9-71867823941a" />
 
 Just click on checkbox next to ***Hide extensions for known types***
+<img width="382" height="477" alt="image" src="https://github.com/user-attachments/assets/5ca0f877-8765-454e-89b7-7b1f7144a922" />
+
