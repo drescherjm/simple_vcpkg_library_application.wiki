@@ -22,3 +22,5 @@ Any port needs at least 2 files. The 2 files are `vcpkg.json` and `portfile.cmak
 }
 ```
 
+The 2 dependencies listed are needed for commands specified in the [[portfile.cmake for simple-vcpkg-library]]
+
