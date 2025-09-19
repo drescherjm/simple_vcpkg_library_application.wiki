@@ -4,7 +4,7 @@ The first step would be to make sure you install at least 1 of these tools to wo
 3. [GitHub CLI](https://cli.github.com)
 
 One way to easily install these is to use [winget]() 
-[[Install Git tools using Winget]]
+<br>[[Install Git tools using Winget]]
 
 ### Select a folder for your projects:
 For this example I created a Projects folder in the user profile. I opened PowerShell and typed
