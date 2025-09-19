@@ -19,10 +19,16 @@ By default for all CMake based projects you will have an ***ALL_BUILD*** project
 
 This project is there to allow an easy way to build all projects in the solution except ones that are specifically set to be excluded from ALL_BUILD. 
 
-## Problem with ALL_BUILD
+## Problem with ALL_BUILD:
 
 If you left the this project (or what CMake calls a target) the default and attempted to debug or run in the IDE you will be greeted with an error message that is understandable for more experienced users but can confuse users who haven't seen this:
  
 <img width="412" height="185" alt="image" src="https://github.com/user-attachments/assets/1c914f1e-f003-4ec9-ae71-8a30fadcfb18" />
 
-The message basically says that ALL_BUILD is not an executable that can be debugged. This is true as ALL_BUIL
+The message basically says that the executable for ALL_BUILD can't be found. Since ALL_BUILD isn't an executable the message is correct. The solution here is to switch the default Startup Project to the executable.
+
+## Switch the Startup Project:
+
+To fix this we need to set 
+
+<img width="528" height="805" alt="image" src="https://github.com/user-attachments/assets/237d1724-d04d-4d9b-b216-cde83696752c" />
