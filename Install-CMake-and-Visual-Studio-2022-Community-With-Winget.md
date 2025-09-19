@@ -20,3 +20,10 @@ Successfully installed
 
 PS C:\Users\User>
 ```
+
+### Modify Visual Studio Community 2022:
+
+From the start menu run ***Visual Studio Installer***
+
+When the window opens it should show that you have ***Visual Studio Community 2022*** installed. If it asks you apply an update. After that is finished click the ***Modify*** button next to Visual Studio.
+
