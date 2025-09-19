@@ -14,7 +14,7 @@ Any port needs at least 2 files. The 2 files are `vcpkg.json` and `portfile.cmak
   "name": "simple-vcpkg-library",
   "version": "0.1.0",
   "description": "This repository creates a very simple test library that simple_vcpkg_library_test_application will consume using vcpkg in manifest mode.",
-  "homepage": "https://github.com/drescherjm/linuxdeployqt",
+  "homepage": "https://github.com/drescherjm/simple_vcpkg_library",
   "dependencies": [
     "vcpkg-cmake",
     "vcpkg-cmake-config"
