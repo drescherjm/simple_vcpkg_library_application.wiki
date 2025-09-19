@@ -69,3 +69,22 @@ or by setting the VCPKG_DISABLE_METRICS environment variable.
 Read more about vcpkg telemetry at docs/about/privacy.md
 PS C:\Users\User\Projects\vcpkg>
 ```
+
+### Go back to the Projects folder:
+```
+PS C:\Users\User\Projects\vcpkg> cd ..
+PS C:\Users\User\Projects>
+```
+
+### Then clone this repository.
+```
+PS C:\Users\User\Projects> git clone https://github.com/drescherjm/simple_vcpkg_library_application.git
+Cloning into 'simple_vcpkg_library_application'...
+remote: Enumerating objects: 38, done.
+remote: Counting objects: 100% (38/38), done.
+remote: Compressing objects: 100% (25/25), done.
+remote: Total 38 (delta 9), reused 31 (delta 5), pack-reused 0 (from 0)
+Receiving objects: 100% (38/38), 6.64 KiB | 3.32 MiB/s, done.
+Resolving deltas: 100% (9/9), done.
+PS C:\Users\User\Projects>
+```
