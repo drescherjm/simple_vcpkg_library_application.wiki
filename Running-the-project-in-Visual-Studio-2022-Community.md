@@ -23,3 +23,6 @@ This project is there to allow an easy way to build all projects in the solution
 
 If you left the this project (or what CMake calls a target) the default and attempted to debug or run in the IDE you will be greeted with an error message that is understandable for more experienced users but can confuse users who haven't seen this:
  
+<img width="412" height="185" alt="image" src="https://github.com/user-attachments/assets/1c914f1e-f003-4ec9-ae71-8a30fadcfb18" />
+
+The message basically says that ALL_BUILD is not an executable that can be debugged. This is true as ALL_BUIL
