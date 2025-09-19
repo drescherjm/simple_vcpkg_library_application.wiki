@@ -38,3 +38,9 @@ Press ***Modify*** in the bottom right hand corner and accept the UAC prompt.
 ### The Installer will download and install:
 <img width="850" height="217" alt="image" src="https://github.com/user-attachments/assets/8259d538-cd50-4b50-a54e-26ef49880169" />
 
+### When the install is finished:
+It will return to this screen when its finished. 
+<img width="849" height="194" alt="image" src="https://github.com/user-attachments/assets/266e8565-6876-4cf4-b4d1-50da5eed3ec7" />
+
+### All done!
+You can close the installer at this point and you will not need to use it any more for the example project from this repository. 
