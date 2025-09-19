@@ -35,5 +35,6 @@ Then click the checkbox next to ***Desktop development with C++***
 ### Start the install of the C++ compiler:
 Press ***Modify*** in the bottom right hand corner and accept the UAC prompt.
 
+### The Installer will download and install:
 <img width="850" height="217" alt="image" src="https://github.com/user-attachments/assets/8259d538-cd50-4b50-a54e-26ef49880169" />
 
