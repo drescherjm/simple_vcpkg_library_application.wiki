@@ -31,4 +31,4 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
 
-Since this file has comments that explain most of the important parts I won't duplicate this information. Instead I will remind you there is a page [[
+Since this file has comments that explain most of the important parts I won't duplicate this information. Instead I will remind you there is a page [[Updating the dependent library.]] that describes the changes you need to make in this file after you update the library in your repository.
