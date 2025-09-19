@@ -1,4 +1,3 @@
-### First Step:
 After committing changes to a dependent library, you must edit its `portfile.cmake` file to use the updates in your project.
 
 ```
