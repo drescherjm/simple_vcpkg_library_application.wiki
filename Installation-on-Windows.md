@@ -130,6 +130,16 @@ PS C:\Users\User\Projects\simple_vcpkg_library_application>
 ```
 
 ### Configure the project with CMake:
+
+After changing directory to the build folder you created in the last step you will have CMake configure the project which will use [vcpkg manifest mode](https://learn.microsoft.com/en-us/vcpkg/concepts/manifest-mode) to build and install the dependent library. 
+The command you will type is the following:
+```
+cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
+```
+
+
+
+
 ```
 PS C:\Users\User\Projects\simple_vcpkg_library_application> cd .\build\
 PS C:\Users\User\Projects\simple_vcpkg_library_application\build>  cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
