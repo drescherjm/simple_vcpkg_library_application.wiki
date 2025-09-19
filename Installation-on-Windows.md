@@ -113,6 +113,17 @@ PS C:\Users\User\Projects>
 With CMake it's [preferred to do out of source building](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Getting%20Started.html#directory-structure). So we will start by changing directory to the folder containing the code for this repository. 
 ```
 PS C:\Users\User\Projects> cd .\simple_vcpkg_library_application\
+PS C:\Users\User\Projects\simple_vcpkg_library_application> mkdir build
+
+
+    Directory: C:\Users\User\Projects\simple_vcpkg_library_application
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         9/18/2025  10:33 PM                build
+
+
 PS C:\Users\User\Projects\simple_vcpkg_library_application>
 ```
 
