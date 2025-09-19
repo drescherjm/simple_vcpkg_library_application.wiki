@@ -32,3 +32,4 @@ PS C:\Users\User>
 ```
 
 After Installation close and restart your PowerShell.
+If you don't do this the command line utilities may not be available in your PATH.
