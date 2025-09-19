@@ -17,4 +17,9 @@ Double click on the simple_vcpkg_application.sln file to open it in Visual Studi
 By default for all CMake based projects you will have an ***ALL_BUILD*** project and when you first open your solution file this project will be the default or ***startup project***
 <img width="1238" height="878" alt="image" src="https://github.com/user-attachments/assets/00d222b8-1dc1-4512-b08d-a12b5470ce76" />
 
+This project is there to allow an easy way to build all projects in the solution except ones that are specifically set to be excluded from ALL_BUILD. 
 
+## Problem with ALL_BUILD
+
+If you left the this project (or what CMake calls a target) the default and attempted to debug or run in the IDE you will be greeted with an error message that is understandable for more experienced users but can confuse users who haven't seen this:
+ 
