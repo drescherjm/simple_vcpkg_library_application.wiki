@@ -141,11 +141,12 @@ The command you will type is the following:
 cmake -S .. -B . -DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake" -G "Visual Studio 17 2022"
 ```
 #### Description of this command:
-```
--S .. -- means that the source code is up 1 folder in the `C:\Users\User\Projects\simple_vcpkg_library_application` folder.
--B .  -- means to put the build output in the current folder.
--DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake"  -- Injects [vcpkg](https://github.com/Microsoft/vcpkg)
-```
+1. `-S ..`
+<br>This means that the source code is up 1 folder in the `C:\Users\User\Projects\simple_vcpkg_library_application` folder.
+2. `-B .`  
+This means to put the build output in the current folder.
+3. `-DCMAKE_TOOLCHAIN_FILE="..\vcpkg\scripts\buildsystems\vcpkg.cmake"`  
+Injects [vcpkg](https://github.com/Microsoft/vcpkg) into CMake. 
 
 #### Here is that command in action:
 ```
