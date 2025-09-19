@@ -10,4 +10,4 @@ The `simple_vcpkg_library_application/vckg.json` file configures vcpkg settings 
 }
 ```
 
-The main part of this is that it tells vcpkg that the current project is dependent on a project called `simple-vcpkg-library`
+The most important part of this is that it tells vcpkg that the current project is dependent on a project called `simple-vcpkg-library`
