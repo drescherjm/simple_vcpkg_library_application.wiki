@@ -99,4 +99,4 @@ d-----         9/18/2025   9:41 PM                vcpkg
 ```
 
 ### Install CMake and Visual Studio:
-
+[[Install CMake and Visual Studio 2022 Community With Winget]]
