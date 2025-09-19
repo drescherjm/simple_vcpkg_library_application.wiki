@@ -30,3 +30,5 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME SimpleLibraryExample CONFIG_PATH lib/cmake
 # Install license into share/${PORT}/
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 ```
+
+Since this file has comments that explain most of the important parts I won't duplicate this information. Instead I will remind you there is a page [[
