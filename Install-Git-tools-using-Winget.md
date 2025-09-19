@@ -30,3 +30,5 @@ Successfully installed
 
 PS C:\Users\User>
 ```
+
+After Installation close and restart your PowerShell.
