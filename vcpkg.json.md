@@ -9,3 +9,5 @@ The `vckg.json` file configures vcpkg settings.
   ]
 }
 ```
+
+The main part of this is that it tells vcpkg that the current project is dependent on a project called `simple-vcpkg-library`
